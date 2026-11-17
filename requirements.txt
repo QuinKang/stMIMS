@@ -1,0 +1,37 @@
+--find-links https://data.pyg.org/whl/torch-2.4.0+cu118.html
+--only-binary torch,torchvision,torch-scatter,torch-sparse,pyg-lib,torch-cluster,torch-spline-conv
+torch @ https://download.pytorch.org/whl/cu118/torch-2.4.1%2Bcu118-cp310-cp310-linux_x86_64.whl#sha256=740bae6eb10c6b41cb86c4f9e84da0b4533b5595aed4f06694d95d5e32b4076c
+torchvision @ https://download.pytorch.org/whl/cu118/torchvision-0.19.1%2Bcu118-cp310-cp310-linux_x86_64.whl#sha256=330e122edb647c58be0f9705291438306ff33a448b2665f80a3471ed99a118bf
+torch-geometric==2.7.0
+torch-scatter==2.1.2+pt24cu118
+torch-sparse==0.6.18+pt24cu118
+pyg-lib==0.4.0+pt24cu118
+torch-cluster==1.6.3+pt24cu118
+torch-spline-conv==1.2.2+pt24cu118
+anndata==0.11.4
+h5py==3.15.1
+igraph==0.11.8
+leidenalg==0.10.2
+louvain==0.8.2
+setuptools==80.9.0
+networkx==3.4.2
+numpy==2.2.6
+pandas==2.3.3
+pillow==12.0.0
+psutil==7.2.1
+scanpy==1.10.3
+scikit-learn==1.7.2
+scipy==1.15.3
+tqdm==4.67.1
+open-clip-torch==2.23.0
+timm==1.0.24
+huggingface-hub==1.12.2
+safetensors==0.7.0
+matplotlib==3.10.8
+seaborn==0.13.2
+statsmodels==0.14.6
+umap-learn==0.5.9.post2
+openpyxl==3.1.5
+numba==0.63.1
+llvmlite==0.46.0
+pynndescent==0.6.0
