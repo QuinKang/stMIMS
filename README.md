@@ -10,7 +10,7 @@ stMIMS integrates histological images and spatial gene expression profiles throu
 
 ![Overview of stMIMS](img/Figure1.png)
 
-<p align="center">Figure 1. Overview of stMIMS.</p>
+<p align="center"><strong>Figure 1 Overview of stMIMS</strong></p>
 
 ## 2. Tutorial
 
